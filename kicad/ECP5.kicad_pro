@@ -77,7 +77,64 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|128275000|102325000|38580720-f81a-4099-9f71-6ca9ac03cb5a|f9e552c5-92d9-4168-a23c-328eea995acc",
+          ""
+        ],
+        [
+          "courtyards_overlap|131275000|102325000|dbddaa09-a325-4d3f-83e8-620ba06cd00f|f9e552c5-92d9-4168-a23c-328eea995acc",
+          ""
+        ],
+        [
+          "courtyards_overlap|134275000|102325000|b0589fdc-187a-43fa-ae83-47fde1db27f1|f9e552c5-92d9-4168-a23c-328eea995acc",
+          ""
+        ],
+        [
+          "courtyards_overlap|137275000|102325000|37b695b3-d411-4a0a-8347-bea21747b6ef|f9e552c5-92d9-4168-a23c-328eea995acc",
+          ""
+        ],
+        [
+          "courtyards_overlap|140275000|102325000|0cc5fca0-10e2-4f1a-96e5-896c3379b966|f9e552c5-92d9-4168-a23c-328eea995acc",
+          ""
+        ],
+        [
+          "courtyards_overlap|143275000|102325000|c56c1244-a901-452e-adb7-8c80df214dae|f9e552c5-92d9-4168-a23c-328eea995acc",
+          ""
+        ],
+        [
+          "courtyards_overlap|146275000|102325000|91468beb-5276-495b-98c9-b7373e0919c9|f9e552c5-92d9-4168-a23c-328eea995acc",
+          ""
+        ],
+        [
+          "courtyards_overlap|149275000|102325000|17daedaa-2375-44d1-b525-6bda910035be|f9e552c5-92d9-4168-a23c-328eea995acc",
+          ""
+        ],
+        [
+          "courtyards_overlap|152275000|102325000|8ca1984f-d4f8-4291-977a-198716d09a5e|f9e552c5-92d9-4168-a23c-328eea995acc",
+          ""
+        ],
+        [
+          "courtyards_overlap|155275000|102325000|b764903f-a15f-4cde-8ab2-c04ddca0eda0|f9e552c5-92d9-4168-a23c-328eea995acc",
+          ""
+        ],
+        [
+          "courtyards_overlap|158275000|102325000|4ce83046-16ab-488d-bf12-ededb92e6e9c|f9e552c5-92d9-4168-a23c-328eea995acc",
+          ""
+        ],
+        [
+          "courtyards_overlap|161275000|102325000|11c2f93b-0e5e-4524-a21f-d822a96777f7|f9e552c5-92d9-4168-a23c-328eea995acc",
+          ""
+        ],
+        [
+          "courtyards_overlap|164275000|102325000|29c30288-7bf6-43f7-ad6b-a1e07f8bbcbd|f9e552c5-92d9-4168-a23c-328eea995acc",
+          ""
+        ],
+        [
+          "courtyards_overlap|167707609|102325000|f9e552c5-92d9-4168-a23c-328eea995acc|fee13558-84e2-4d34-b2f1-3466d17881dd",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -847,6 +904,12 @@
         },
         {
           "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": true
+        },
+        {
+          "group_by": false,
           "label": "Footprint",
           "name": "Footprint",
           "show": true
@@ -856,12 +919,6 @@
           "label": "DNP",
           "name": "${DNP}",
           "show": true
-        },
-        {
-          "group_by": false,
-          "label": "Description",
-          "name": "Description",
-          "show": false
         },
         {
           "group_by": false,
@@ -875,7 +932,7 @@
       "include_excluded_from_bom": false,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Reference"
+      "sort_field": "Footprint"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -935,7 +992,7 @@
         "uuid": "968e4a2d-0ddb-4369-8334-6b9cd7c9ac3a"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#FLG1-2,#PWR1-46,C1-3,D1-32,H1-4,J1-4,R1-34,SW1-2,U1",
     "variants": []
   },
   "sheets": [
