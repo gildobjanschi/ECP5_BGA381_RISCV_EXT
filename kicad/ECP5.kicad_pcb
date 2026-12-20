@@ -133,9 +133,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "../../Desktop/")
+			(outputdirectory "../Fabrication 12-20-2026/")
 		)
 	)
 	(footprint "LED_SMD:LED_0603_1608Metric"
@@ -144,7 +144,7 @@
 		(at 146.8 83.7 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D13"
+		(property "Reference" "D23"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "8706e62a-5657-42b2-8296-c05eadbc05aa")
@@ -359,7 +359,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D13-K)")
+			(net "Net-(D23-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "dc355b24-ed61-4bdc-b75b-deb40fd7f2a9")
@@ -393,7 +393,7 @@
 		(at 161.8 83.7 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D24"
+		(property "Reference" "D28"
 			(at 0 1.275 90)
 			(layer "F.SilkS")
 			(uuid "08113d22-8629-4766-83d6-886f6314c959")
@@ -607,7 +607,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D24-K)")
+			(net "Net-(D28-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "c99484a4-bef5-4296-a2c1-eb82e7943359")
@@ -641,7 +641,7 @@
 		(at 164.8 80.5 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R28"
+		(property "Reference" "R29"
 			(at 0 -1.25 90)
 			(layer "F.SilkS")
 			(uuid "d5a2ad20-e379-4060-bc35-3ba8979fe946")
@@ -794,7 +794,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D26-K)")
+			(net "Net-(D29-K)")
 			(pintype "passive")
 			(uuid "6226b5a0-813e-448a-8a72-bb751306baa3")
 		)
@@ -826,7 +826,7 @@
 		(at 164.8 98.3 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R27"
+		(property "Reference" "R13"
 			(at 0 -1.25 90)
 			(layer "F.SilkS")
 			(uuid "0054bb58-40d3-4b43-b0ec-914517759871")
@@ -979,7 +979,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D25-K)")
+			(net "Net-(D13-K)")
 			(pintype "passive")
 			(uuid "1e147418-b53c-430c-b896-92de59ee3ec5")
 		)
@@ -1011,7 +1011,7 @@
 		(at 137.8 98.3 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R9"
+		(property "Reference" "R4"
 			(at 0 -1.2 90)
 			(layer "F.SilkS")
 			(uuid "c3478ae9-8ab6-4963-9153-bc931a54033c")
@@ -1163,7 +1163,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D7-K)")
+			(net "Net-(D4-K)")
 			(pintype "passive")
 			(uuid "8f85215e-3f66-4d51-baf6-9c8f489cc918")
 		)
@@ -1327,7 +1327,7 @@
 		(at 152.8 80.5 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R18"
+		(property "Reference" "R25"
 			(at 0.025 -1.225 90)
 			(layer "F.SilkS")
 			(uuid "c97e5631-7f11-40aa-a6a0-7bfdd1d06785")
@@ -1479,7 +1479,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D16-K)")
+			(net "Net-(D25-K)")
 			(pintype "passive")
 			(uuid "e51f81be-e87f-44d1-aeb3-355de2ea10b0")
 		)
@@ -1511,7 +1511,7 @@
 		(at 155.8 98.3 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R23"
+		(property "Reference" "R10"
 			(at 0 -1.2 90)
 			(layer "F.SilkS")
 			(uuid "b155ef66-9515-41a1-b068-558e2570c9b5")
@@ -1663,7 +1663,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D21-K)")
+			(net "Net-(D10-K)")
 			(pintype "passive")
 			(uuid "aa568cc5-f40c-42b0-b674-0385197530f5")
 		)
@@ -1695,7 +1695,7 @@
 		(at 155.8 101.5 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D21"
+		(property "Reference" "D10"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "6639660a-c262-4898-a3f2-ec5065257e12")
@@ -1909,7 +1909,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D21-K)")
+			(net "Net-(D10-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "fc4b2754-ebee-42a9-ab40-33e1b3e3c4be")
@@ -2128,7 +2128,7 @@
 		(at 137.8 80.5 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R10"
+		(property "Reference" "R20"
 			(at 0 -1.3 90)
 			(layer "F.SilkS")
 			(uuid "991cd000-c7a9-44c0-ac13-4789949b4e22")
@@ -2280,7 +2280,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D8-K)")
+			(net "Net-(D20-K)")
 			(pintype "passive")
 			(uuid "374795af-f499-4592-a960-5bab8b9fccdd")
 		)
@@ -2312,7 +2312,7 @@
 		(at 158.8 98.3 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R24"
+		(property "Reference" "R11"
 			(at 0 -1.2 90)
 			(layer "F.SilkS")
 			(uuid "7a7cb8da-a072-4303-a856-c431729f1e0b")
@@ -2464,7 +2464,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D22-K)")
+			(net "Net-(D11-K)")
 			(pintype "passive")
 			(uuid "607a3d8d-5842-4335-aacf-4b39495d874a")
 		)
@@ -3384,7 +3384,7 @@
 		(at 167.8 98.3 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R29"
+		(property "Reference" "R14"
 			(at 0 -1.25 90)
 			(layer "F.SilkS")
 			(uuid "a40520cc-9e25-4e2c-870e-5afdfd093d48")
@@ -3537,7 +3537,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D27-K)")
+			(net "Net-(D14-K)")
 			(pintype "passive")
 			(uuid "6eb2dfb0-c2b9-4218-8564-ce0471160821")
 		)
@@ -3569,7 +3569,7 @@
 		(at 127.55 80.5 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R2"
+		(property "Reference" "R17"
 			(at 0 -1.25 90)
 			(layer "F.SilkS")
 			(uuid "469468df-bd01-4b93-8f4a-09346b9f3e28")
@@ -3722,7 +3722,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D2-K)")
+			(net "Net-(D17-K)")
 			(pintype "passive")
 			(uuid "0f253bb1-a9a2-4d25-a015-d3b4a4b59246")
 		)
@@ -3754,7 +3754,7 @@
 		(at 140.8 83.7 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D10"
+		(property "Reference" "D21"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "90f3fc06-cac1-4f48-9692-61eab9e8837c")
@@ -3969,7 +3969,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D10-K)")
+			(net "Net-(D21-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "987d8827-d6b6-4d29-b6a3-2dcd3681f98f")
@@ -4156,7 +4156,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D28-K)")
+			(net "Net-(D30-K)")
 			(pintype "passive")
 			(uuid "df03bf4d-59c6-4308-803a-d7a7602eebb1")
 		)
@@ -4188,7 +4188,7 @@
 		(at 131.8 83.7 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D4"
+		(property "Reference" "D18"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "9563b9a8-77f3-4a32-87d3-8ec2ed0c305d")
@@ -4403,7 +4403,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D4-K)")
+			(net "Net-(D18-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "d6c736f1-1e34-4e0d-9a60-963657df0387")
@@ -4583,7 +4583,7 @@
 		(at 134.8 101.5 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D5"
+		(property "Reference" "D3"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "ac377cec-c39b-49b9-ad5b-98331793f9fc")
@@ -4797,7 +4797,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D5-K)")
+			(net "Net-(D3-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "9e7eb4d3-9dcf-45f6-9f85-7a0143ff928c")
@@ -4831,7 +4831,7 @@
 		(at 131.8 98.3 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R5"
+		(property "Reference" "R2"
 			(at 0 -1.25 90)
 			(layer "F.SilkS")
 			(uuid "a135a974-255a-414c-84a9-52ec0b2cf436")
@@ -4984,7 +4984,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D3-K)")
+			(net "Net-(D2-K)")
 			(pintype "passive")
 			(uuid "91a84fa5-471a-49bb-8ec0-603e783d2106")
 		)
@@ -5016,7 +5016,7 @@
 		(at 170.8 101.5 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D29"
+		(property "Reference" "D15"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "67a19c84-753c-4e71-ae78-30b1b549df17")
@@ -5230,7 +5230,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D29-K)")
+			(net "Net-(D15-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "df3bbd77-6d95-4d69-a1e5-2f1b71d1ea4d")
@@ -5449,7 +5449,7 @@
 		(at 146.8 80.5 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R15"
+		(property "Reference" "R23"
 			(at 0 -1.25 90)
 			(layer "F.SilkS")
 			(uuid "1328db30-b055-4846-83c9-a695ada8fdee")
@@ -5602,7 +5602,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D13-K)")
+			(net "Net-(D23-K)")
 			(pintype "passive")
 			(uuid "cf526033-d033-4189-b04f-214de3c60561")
 		)
@@ -5634,7 +5634,7 @@
 		(at 143.8 98.3 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R13"
+		(property "Reference" "R6"
 			(at 0 -1.2 90)
 			(layer "F.SilkS")
 			(uuid "49aa32d1-2951-4e90-8e53-5c3257c3cc77")
@@ -5786,7 +5786,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D11-K)")
+			(net "Net-(D6-K)")
 			(pintype "passive")
 			(uuid "87c3b7ad-35a9-4210-9bff-4aa37be7b1a4")
 		)
@@ -5818,7 +5818,7 @@
 		(at 170.8 83.7 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D30"
+		(property "Reference" "D31"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "88c694be-c317-4429-8cb8-e5e1f2b7fb8c")
@@ -6033,7 +6033,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D30-K)")
+			(net "Net-(D31-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "7d7b59f1-59f8-40bd-9451-21b67957170b")
@@ -6316,7 +6316,7 @@
 		(at 146.8 101.5 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D14"
+		(property "Reference" "D7"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "4e59b93f-da44-4efa-a34b-aa02438c76d9")
@@ -6531,7 +6531,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D14-K)")
+			(net "Net-(D7-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "c84716a2-ff70-44c7-bd9e-c55ebc4bf2d1")
@@ -6565,7 +6565,7 @@
 		(at 155.8 80.5 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R20"
+		(property "Reference" "R26"
 			(at 0 -1.25 90)
 			(layer "F.SilkS")
 			(uuid "88b2fe66-1446-44ef-9e1f-0b79cd403bbe")
@@ -6717,7 +6717,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D18-K)")
+			(net "Net-(D26-K)")
 			(pintype "passive")
 			(uuid "ef373840-ab76-444f-ac13-42ae066dd48f")
 		)
@@ -6749,7 +6749,7 @@
 		(at 155.8 83.7 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D18"
+		(property "Reference" "D26"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "83496398-84f6-471a-810f-55aa68aec165")
@@ -6963,7 +6963,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D18-K)")
+			(net "Net-(D26-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "ae6e453d-a0a1-42c1-8874-dcb7f36b6ad9")
@@ -6997,7 +6997,7 @@
 		(at 161.8 98.3 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R25"
+		(property "Reference" "R12"
 			(at 0 -1.2 90)
 			(layer "F.SilkS")
 			(uuid "02b3f1c2-85a4-4f01-9617-2a8a730205db")
@@ -7149,7 +7149,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D23-K)")
+			(net "Net-(D12-K)")
 			(pintype "passive")
 			(uuid "13c38a36-c3f7-4c5f-a443-702ef9f5620e")
 		)
@@ -7181,7 +7181,7 @@
 		(at 143.8 101.5 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D11"
+		(property "Reference" "D6"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "22f8b79b-4eaa-492d-8bd1-d4f440f32155")
@@ -7395,7 +7395,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D11-K)")
+			(net "Net-(D6-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "fa1a8f9e-79c2-434f-b57a-62a3e46b84c7")
@@ -7429,7 +7429,7 @@
 		(at 146.3 74.1 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R4"
+		(property "Reference" "R34"
 			(at 0 -1.25 90)
 			(layer "F.SilkS")
 			(uuid "336b351a-c609-49c1-adb9-5f3a704fb03e")
@@ -7591,7 +7591,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(R4-Pad2)")
+			(net "Net-(R34-Pad2)")
 			(pintype "passive")
 			(uuid "e15b7637-3286-4d6d-bfc2-be5e928f9dab")
 		)
@@ -7614,7 +7614,7 @@
 		(at 134.8 80.5 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R8"
+		(property "Reference" "R19"
 			(at 0 -1.25 90)
 			(layer "F.SilkS")
 			(uuid "7b00cad4-fcab-464c-9734-5d21f0565b97")
@@ -7767,7 +7767,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D6-K)")
+			(net "Net-(D19-K)")
 			(pintype "passive")
 			(uuid "c0435c34-f53e-4668-9b4f-01c2ec55ab16")
 		)
@@ -7799,7 +7799,7 @@
 		(at 134.8 98.3 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R7"
+		(property "Reference" "R3"
 			(at 0 -1.2 90)
 			(layer "F.SilkS")
 			(uuid "d4d519a1-595b-4416-a089-a069cde737d0")
@@ -7951,7 +7951,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D5-K)")
+			(net "Net-(D3-K)")
 			(pintype "passive")
 			(uuid "f4e0d71d-c4ce-47e8-ac8d-54bdf65c0597")
 		)
@@ -8848,7 +8848,7 @@
 		(at 137.8 83.7 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D8"
+		(property "Reference" "D20"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "a74cd693-9550-4d7c-be54-d5b4006b740f")
@@ -9062,7 +9062,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D8-K)")
+			(net "Net-(D20-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "0aa8d9e3-112f-4372-b100-7e75aa262f5d")
@@ -9096,7 +9096,7 @@
 		(at 127.55 83.7 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D2"
+		(property "Reference" "D17"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "6f8932ae-c7d8-4a41-a21f-fa47f10e0dc0")
@@ -9311,7 +9311,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D2-K)")
+			(net "Net-(D17-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "727d9105-0c66-4736-b1a8-6e5a04dd5179")
@@ -9345,7 +9345,7 @@
 		(at 170.8 98.3 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R31"
+		(property "Reference" "R15"
 			(at 0 -1.2 90)
 			(layer "F.SilkS")
 			(uuid "44561409-4cd8-47ed-9dc9-72a3acf4527f")
@@ -9497,7 +9497,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D29-K)")
+			(net "Net-(D15-K)")
 			(pintype "passive")
 			(uuid "b7319d06-9c04-4714-af7c-d982064f982c")
 		)
@@ -9529,7 +9529,7 @@
 		(at 143.8 83.7 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D12"
+		(property "Reference" "D22"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "df8865d5-e46b-4654-a70b-53a9f3c65606")
@@ -9744,7 +9744,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D12-K)")
+			(net "Net-(D22-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "e1e2ea43-1373-4ac5-8592-9784117d5eef")
@@ -9963,7 +9963,7 @@
 		(at 149.8 98.3 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R19"
+		(property "Reference" "R8"
 			(at 0 -1.2 90)
 			(layer "F.SilkS")
 			(uuid "7539056a-e6d4-475a-9244-c4176229ff17")
@@ -10115,7 +10115,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D17-K)")
+			(net "Net-(D8-K)")
 			(pintype "passive")
 			(uuid "327ec71b-ef6c-4a9a-b6ca-ea9b7df2af10")
 		)
@@ -10419,7 +10419,7 @@
 			(size 1.55 1.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1923076923)
-			(net "Net-(R3-Pad2)")
+			(net "Net-(R33-Pad2)")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "965fa28b-505e-4212-970d-e3715a984dff")
@@ -10429,7 +10429,7 @@
 			(size 1.55 1.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1923076923)
-			(net "Net-(R3-Pad2)")
+			(net "Net-(R33-Pad2)")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "161a8309-b06c-4d71-b2ce-6a93be643f7a")
@@ -10473,7 +10473,7 @@
 		(at 170.8 80.5 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R32"
+		(property "Reference" "R31"
 			(at 0 -1.25 90)
 			(layer "F.SilkS")
 			(uuid "3dd9cf9d-db41-4b24-90d3-62b9babdf113")
@@ -10626,7 +10626,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D30-K)")
+			(net "Net-(D31-K)")
 			(pintype "passive")
 			(uuid "dc3ef63d-6a93-4341-9bef-b2ab62bdf077")
 		)
@@ -10658,7 +10658,7 @@
 		(at 131.8 101.5 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D3"
+		(property "Reference" "D2"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "23d3bc84-b850-48cb-a906-0a26f617048b")
@@ -10873,7 +10873,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D3-K)")
+			(net "Net-(D2-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "36d6162e-9ec9-44c3-a2cc-085742c45601")
@@ -10907,7 +10907,7 @@
 		(at 167.8 83.7 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D28"
+		(property "Reference" "D30"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "f3ae722b-afda-409d-95af-8495a3b6fe75")
@@ -11122,7 +11122,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D28-K)")
+			(net "Net-(D30-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "ecb228db-8363-43f1-96d3-c14cefc29f03")
@@ -11156,7 +11156,7 @@
 		(at 173.8 101.5 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D31"
+		(property "Reference" "D16"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "04347081-302f-4755-ac25-85e5e7fe445b")
@@ -11371,7 +11371,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D31-K)")
+			(net "Net-(D16-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "231c2f25-b1ea-4c77-9863-6edd907219af")
@@ -11405,7 +11405,7 @@
 		(at 173.8 80.5 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R34"
+		(property "Reference" "R32"
 			(at 0 -1.25 90)
 			(layer "F.SilkS")
 			(uuid "e3f8edd4-15fb-4437-af58-ec1f82b9eceb")
@@ -11862,7 +11862,7 @@
 			(size 1.55 1.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1923076923)
-			(net "Net-(R4-Pad2)")
+			(net "Net-(R34-Pad2)")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "ffa2b825-4e3c-4a05-8f7b-5380ef6d1972")
@@ -11872,7 +11872,7 @@
 			(size 1.55 1.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1923076923)
-			(net "Net-(R4-Pad2)")
+			(net "Net-(R34-Pad2)")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "d7a17da9-591b-403c-98a6-f66d7daede94")
@@ -11916,7 +11916,7 @@
 		(at 149.8 101.5 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D17"
+		(property "Reference" "D8"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "0ee5a181-706f-4bb2-af6d-73f0fbd3e8af")
@@ -12130,7 +12130,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D17-K)")
+			(net "Net-(D8-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "25a090a0-d369-456e-abc1-48da70a86bcb")
@@ -12164,7 +12164,7 @@
 		(at 173.8 98.3 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R33"
+		(property "Reference" "R16"
 			(at 0 -1.25 90)
 			(layer "F.SilkS")
 			(uuid "97e81a0b-6ed5-4b67-96b7-c5e75dbedadc")
@@ -12317,7 +12317,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D31-K)")
+			(net "Net-(D16-K)")
 			(pintype "passive")
 			(uuid "7aa3d70b-da81-4ef4-9465-c1871e994adf")
 		)
@@ -12349,7 +12349,7 @@
 		(at 149.8 83.7 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D15"
+		(property "Reference" "D24"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "6b18c743-fc2b-42cf-a4a1-bdfb6e95aafe")
@@ -12564,7 +12564,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D15-K)")
+			(net "Net-(D24-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "5fe3b132-45de-427b-b48c-48be3f547a95")
@@ -12598,7 +12598,7 @@
 		(at 140.8 98.3 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R11"
+		(property "Reference" "R5"
 			(at 0 -1.2 90)
 			(layer "F.SilkS")
 			(uuid "4bdf2ab4-effb-4e14-8cac-1ed1ebde64c8")
@@ -12750,7 +12750,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D9-K)")
+			(net "Net-(D5-K)")
 			(pintype "passive")
 			(uuid "a0f18db2-4105-4e96-8d49-f0de97c7be29")
 		)
@@ -12782,7 +12782,7 @@
 		(at 152.8 98.3 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R21"
+		(property "Reference" "R9"
 			(at 0 -1.2 90)
 			(layer "F.SilkS")
 			(uuid "f7e2d693-6d9f-4aac-ae65-636b7efc3f02")
@@ -12934,7 +12934,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D19-K)")
+			(net "Net-(D9-K)")
 			(pintype "passive")
 			(uuid "a8fad200-a90a-412c-b30f-9f32c7cd9c4f")
 		)
@@ -13098,7 +13098,7 @@
 		(at 131 74.1 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R3"
+		(property "Reference" "R33"
 			(at 0 -1.1 90)
 			(layer "F.SilkS")
 			(uuid "3807f832-a388-4465-8325-b4f8d93cc57b")
@@ -13260,7 +13260,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(R3-Pad2)")
+			(net "Net-(R33-Pad2)")
 			(pintype "passive")
 			(uuid "a5cf2af6-2b78-478d-9ed9-9031b77e4ccd")
 		)
@@ -13899,7 +13899,7 @@
 		(at 146.8 98.3 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R16"
+		(property "Reference" "R7"
 			(at 0 -1.25 90)
 			(layer "F.SilkS")
 			(uuid "1ca90a4e-e33b-4981-b960-4da5d78629b8")
@@ -14052,7 +14052,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D14-K)")
+			(net "Net-(D7-K)")
 			(pintype "passive")
 			(uuid "2333d210-9972-4e11-b148-bc34219e5a90")
 		)
@@ -14084,7 +14084,7 @@
 		(at 161.8 101.5 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D23"
+		(property "Reference" "D12"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "d9160b7f-ad0b-48a3-8a9c-d86f0a7709d5")
@@ -14298,7 +14298,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D23-K)")
+			(net "Net-(D12-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "c1faa44f-e4a9-4842-ad5b-bc9e3bd832ae")
@@ -14332,7 +14332,7 @@
 		(at 140.8 101.5 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D9"
+		(property "Reference" "D5"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "9e9808be-8eb4-4f70-b9a0-bf248e390a44")
@@ -14546,7 +14546,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D9-K)")
+			(net "Net-(D5-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "cb2c12e7-903a-4864-ac9b-5f90715426e2")
@@ -14580,7 +14580,7 @@
 		(at 131.8 80.5 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R6"
+		(property "Reference" "R18"
 			(at 0 -1.25 90)
 			(layer "F.SilkS")
 			(uuid "421bd0ac-0cb1-4f0f-aca5-e027576b9761")
@@ -14733,7 +14733,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D4-K)")
+			(net "Net-(D18-K)")
 			(pintype "passive")
 			(uuid "8fbeb2b0-a0c5-4ba3-ad78-476daeb77813")
 		)
@@ -14765,7 +14765,7 @@
 		(at 164.8 101.5 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D25"
+		(property "Reference" "D13"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "49d2b820-2a3a-4968-b43c-45499fef25eb")
@@ -14980,7 +14980,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D25-K)")
+			(net "Net-(D13-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "438c79d3-e714-4b44-9a4f-9aacb932fa95")
@@ -15014,7 +15014,7 @@
 		(at 134.8 83.7 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D6"
+		(property "Reference" "D19"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "e032ffeb-385d-454d-aac3-a346f878cce8")
@@ -15229,7 +15229,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D6-K)")
+			(net "Net-(D19-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "7d515ca4-e7d7-4bde-80cf-e2b9b8ab20db")
@@ -15263,7 +15263,7 @@
 		(at 152.8 101.4875 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D19"
+		(property "Reference" "D9"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "29f57dc0-c556-412f-ba1d-052aaa58ba8d")
@@ -15477,7 +15477,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D19-K)")
+			(net "Net-(D9-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "1d41a07e-1f3d-44da-953b-12c80e82f745")
@@ -15511,7 +15511,7 @@
 		(at 158.8 101.5 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D22"
+		(property "Reference" "D11"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "67d59c96-4975-403f-89f9-5b7772662908")
@@ -15725,7 +15725,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D22-K)")
+			(net "Net-(D11-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "802d5036-2328-4a0f-ab2f-f6cd2858a33c")
@@ -15759,7 +15759,7 @@
 		(at 152.8 83.7 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D16"
+		(property "Reference" "D25"
 			(at 0 1.3 90)
 			(layer "F.SilkS")
 			(uuid "5c485a22-d8c0-4fc6-a0bb-5b9cf59267e7")
@@ -15973,7 +15973,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D16-K)")
+			(net "Net-(D25-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "71a16da6-75fa-4bf6-be6c-fd10dec141fb")
@@ -16007,7 +16007,7 @@
 		(at 140.8 80.5 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R12"
+		(property "Reference" "R21"
 			(at 0 -1.25 90)
 			(layer "F.SilkS")
 			(uuid "f77a0625-c60d-4f01-9ada-42c18c492ace")
@@ -16160,7 +16160,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D10-K)")
+			(net "Net-(D21-K)")
 			(pintype "passive")
 			(uuid "598e9789-e62c-414c-82dc-6af32623c1e0")
 		)
@@ -16192,7 +16192,7 @@
 		(at 161.8 80.5 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R26"
+		(property "Reference" "R28"
 			(at 0 -1.225 90)
 			(layer "F.SilkS")
 			(uuid "340b850c-136d-44c4-a91b-76d6c22fc359")
@@ -16344,7 +16344,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D24-K)")
+			(net "Net-(D28-K)")
 			(pintype "passive")
 			(uuid "f766f7bd-af41-4912-a3ff-dc3a7f01df87")
 		)
@@ -16376,7 +16376,7 @@
 		(at 158.8 83.7 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D20"
+		(property "Reference" "D27"
 			(at 0 1.275 90)
 			(layer "F.SilkS")
 			(uuid "f65ab656-a443-47b6-a3c1-4c615da823f6")
@@ -16590,7 +16590,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D20-K)")
+			(net "Net-(D27-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "70fb77e6-7d0d-4755-8924-a6ce29ab6fec")
@@ -16624,7 +16624,7 @@
 		(at 164.8 83.7 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D26"
+		(property "Reference" "D29"
 			(at 0 1.25 90)
 			(layer "F.SilkS")
 			(uuid "408079d8-c6ad-41ee-b3a4-2b7039d02062")
@@ -16839,7 +16839,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D26-K)")
+			(net "Net-(D29-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "9794f81a-b04e-409c-be0f-820d3c4b13d4")
@@ -16873,7 +16873,7 @@
 		(at 149.8 80.5 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R17"
+		(property "Reference" "R24"
 			(at 0 -1.25 90)
 			(layer "F.SilkS")
 			(uuid "c02b536a-9789-4aed-a6ed-c61e4f97b41a")
@@ -17026,7 +17026,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D15-K)")
+			(net "Net-(D24-K)")
 			(pintype "passive")
 			(uuid "3a511c55-701c-412f-90ae-5476640fe5d2")
 		)
@@ -17058,7 +17058,7 @@
 		(at 167.8 101.5 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D27"
+		(property "Reference" "D14"
 			(at 0 1.4 90)
 			(layer "F.SilkS")
 			(uuid "0f623dbd-9d42-4502-962b-95cb9bbb1cd4")
@@ -17273,7 +17273,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D27-K)")
+			(net "Net-(D14-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "60791770-2716-4898-b276-562aeed5eddc")
@@ -17307,7 +17307,7 @@
 		(at 143.8 80.5 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R14"
+		(property "Reference" "R22"
 			(at 0 -1.25 90)
 			(layer "F.SilkS")
 			(uuid "5e391d44-7fa2-4f13-9da6-a444201de8f5")
@@ -17460,7 +17460,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D12-K)")
+			(net "Net-(D22-K)")
 			(pintype "passive")
 			(uuid "4fc5e8e8-ada4-4aa4-bce7-d93dbbce55fb")
 		)
@@ -17492,7 +17492,7 @@
 		(at 137.8 101.5 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D7"
+		(property "Reference" "D4"
 			(at -0.1 1.3 90)
 			(layer "F.SilkS")
 			(uuid "66e78de5-a251-4a1f-a5fc-280782c306f5")
@@ -17706,7 +17706,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D7-K)")
+			(net "Net-(D4-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "df4440e0-8a2b-44f0-b855-00908b4e8a93")
@@ -17740,7 +17740,7 @@
 		(at 158.8 80.5 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R22"
+		(property "Reference" "R27"
 			(at 0 -1.225 90)
 			(layer "F.SilkS")
 			(uuid "06e7520c-1257-418c-a46f-5d42cef1e5b3")
@@ -17892,7 +17892,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D20-K)")
+			(net "Net-(D27-K)")
 			(pintype "passive")
 			(uuid "648d1d65-f4b9-461f-83db-d432db571140")
 		)
@@ -18223,8 +18223,8 @@
 		(uuid "dbcf8e8a-6a45-4419-954e-66531d49fcfe")
 	)
 	(gr_line
-		(start 130.21709 92.609604)
-		(end 130.21709 91.859604)
+		(start 130.4 92.575)
+		(end 130.4 91.825)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -18233,14 +18233,44 @@
 		(uuid "cbd0d17c-b59e-449a-a8e8-93c7c81fca53")
 	)
 	(gr_line
-		(start 130.727502 109.789907)
-		(end 130.727502 109.089907)
+		(start 130.4 94.6)
+		(end 145 94.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "72f16a13-74c4-464b-b002-13336d634167")
+	)
+	(gr_line
+		(start 130.4 94.65)
+		(end 130.4 95.35)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d2b14b09-1ad4-49f2-8669-ce9338f84f9b")
+	)
+	(gr_line
+		(start 130.4 109.75)
+		(end 130.4 109.05)
 		(stroke
 			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
 		(uuid "45064a3f-2802-4e14-90c1-b19f0dffbe5b")
+	)
+	(gr_line
+		(start 145 94.6)
+		(end 145 95.3)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ffbee8a4-9902-419d-a2fc-f4eb7895064f")
 	)
 	(gr_line
 		(start 145 109.75)
@@ -18254,7 +18284,7 @@
 	)
 	(gr_line
 		(start 145 109.8)
-		(end 130.75 109.8)
+		(end 130.4 109.8)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -18273,8 +18303,8 @@
 		(uuid "f519e4bd-75db-4116-9ef6-25ef1655e63f")
 	)
 	(gr_line
-		(start 175.15 92.5875)
-		(end 130.25 92.6125)
+		(start 175.15 92.6)
+		(end 130.4 92.6)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -18429,10 +18459,49 @@
 		(layer "Edge.Cuts")
 		(uuid "ad2dab54-fc49-464c-b297-3dbd51243f69")
 	)
-	(gr_text "Test"
-		(at 136.4 111.2 0)
+	(gr_text "Cache Clr"
+		(at 170.8 102.9 90)
+		(layer "F.SilkS")
+		(uuid "c7352ef3-22c9-4066-bc05-bcda538d9efe")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "Cache Hit"
+		(at 173.7 102.9 90)
+		(layer "F.SilkS")
+		(uuid "ff9e1f79-5d35-41d2-ac09-9b4c926b7ef2")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "Instruction Types"
+		(at 131.7 111.2 0)
 		(layer "F.SilkS")
 		(uuid "cef1ba20-b776-425c-9ccc-786cfd5cf1da")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Test"
+		(at 136.2 94.4 0)
+		(layer "F.SilkS")
+		(uuid "3ed03207-287c-4672-8f85-2de6461abc8d")
 		(effects
 			(font
 				(size 1 1)
@@ -18456,7 +18525,7 @@
 		)
 	)
 	(gr_text "Access"
-		(at 158.3 111.3 0)
+		(at 158.5 111.2 0)
 		(layer "F.SilkS")
 		(uuid "74e59775-85e7-42a4-a47d-45b2fc299557")
 		(effects
@@ -18490,6 +18559,71 @@
 				(thickness 0.2)
 				(bold yes)
 			)
+		)
+	)
+	(gr_text "0"
+		(at 131.8 96 90)
+		(layer "F.SilkS")
+		(uuid "a07fa185-4e4b-4435-a845-3b5864ef5575")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "1"
+		(at 134.7 96 90)
+		(layer "F.SilkS")
+		(uuid "a5528568-0c4a-44bd-bd55-017402f76162")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "2"
+		(at 137.8 96 90)
+		(layer "F.SilkS")
+		(uuid "2efee340-897c-4f73-852d-0a51a783a490")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "3"
+		(at 140.8 96 90)
+		(layer "F.SilkS")
+		(uuid "ba88bb61-5556-4fc7-83b5-73cc8833fe58")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "4"
+		(at 143.8 95.9 90)
+		(layer "F.SilkS")
+		(uuid "121ca1c6-91ef-41a4-ada3-7fba80dc3b0c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left)
 		)
 	)
 	(gr_text "GND"
@@ -19011,10 +19145,10 @@
 			(justify right)
 		)
 	)
-	(gr_text "Test 0"
+	(gr_text "RVI"
 		(at 131.8 102.9 90)
 		(layer "F.SilkS")
-		(uuid "a07fa185-4e4b-4435-a845-3b5864ef5575")
+		(uuid "b22d2d38-c250-4a1a-8048-9b77dad3750d")
 		(effects
 			(font
 				(size 1 1)
@@ -19037,10 +19171,36 @@
 			(justify right)
 		)
 	)
-	(gr_text "Test 1"
-		(at 134.8 102.9 90)
+	(gr_text "RVA"
+		(at 134.8 103 90)
 		(layer "F.SilkS")
-		(uuid "a5528568-0c4a-44bd-bd55-017402f76162")
+		(uuid "9ea9e97a-aa4f-423e-9950-1d762bcfa579")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "Reset"
+		(at 137.8 85.1 90)
+		(layer "F.SilkS")
+		(uuid "54f0f75d-a962-45e1-bd0f-a18597b4874d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "RVM"
+		(at 137.8 102.8 90)
+		(layer "F.SilkS")
+		(uuid "7c2bfe39-0672-4b6b-8388-ef3b551616f6")
 		(effects
 			(font
 				(size 1 1)
@@ -19051,7 +19211,7 @@
 		)
 	)
 	(gr_text "Reg WR"
-		(at 137.8 85.1 90)
+		(at 140.8 85.1 90)
 		(layer "F.SilkS")
 		(uuid "0d3ef6af-1480-436f-a289-668fe65e9164")
 		(effects
@@ -19063,10 +19223,10 @@
 			(justify right)
 		)
 	)
-	(gr_text "Test 2"
-		(at 137.8 102.9 90)
+	(gr_text "RVB"
+		(at 140.8 102.9 90)
 		(layer "F.SilkS")
-		(uuid "2efee340-897c-4f73-852d-0a51a783a490")
+		(uuid "8645cfdb-4357-4453-96d9-fa2dd6a9e5fd")
 		(effects
 			(font
 				(size 1 1)
@@ -19077,7 +19237,7 @@
 		)
 	)
 	(gr_text "Exec"
-		(at 140.8 85.05 90)
+		(at 143.8 85.1 90)
 		(layer "F.SilkS")
 		(uuid "cd928966-eaed-44cd-ac7d-f9289f79cb8c")
 		(effects
@@ -19089,10 +19249,10 @@
 			(justify right)
 		)
 	)
-	(gr_text "Test 3"
-		(at 140.8 102.9 90)
+	(gr_text "Other"
+		(at 143.9 102.9 90)
 		(layer "F.SilkS")
-		(uuid "ba88bb61-5556-4fc7-83b5-73cc8833fe58")
+		(uuid "c36d5d33-0370-44be-a5e2-187f8988aa4c")
 		(effects
 			(font
 				(size 1 1)
@@ -19103,35 +19263,9 @@
 		)
 	)
 	(gr_text "Reg RD"
-		(at 143.8 85.05 90)
-		(layer "F.SilkS")
-		(uuid "3eca079a-6fc3-47a7-8b0c-e0d6b6c69dcd")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.2)
-				(bold yes)
-			)
-			(justify right)
-		)
-	)
-	(gr_text "Test 4"
-		(at 143.8 102.9 90)
-		(layer "F.SilkS")
-		(uuid "121ca1c6-91ef-41a4-ada3-7fba80dc3b0c")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.2)
-				(bold yes)
-			)
-			(justify right)
-		)
-	)
-	(gr_text "Jmp"
 		(at 146.8 85.1 90)
 		(layer "F.SilkS")
-		(uuid "d421c1e4-0799-4a1b-9570-e344e3d1e190")
+		(uuid "3eca079a-6fc3-47a7-8b0c-e0d6b6c69dcd")
 		(effects
 			(font
 				(size 1 1)
@@ -19349,32 +19483,6 @@
 			(justify right)
 		)
 	)
-	(gr_text "Cache"
-		(at 170.8 102.9 90)
-		(layer "F.SilkS")
-		(uuid "c7352ef3-22c9-4066-bc05-bcda538d9efe")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.2)
-				(bold yes)
-			)
-			(justify right)
-		)
-	)
-	(gr_text "Reset"
-		(at 173.7 103 90)
-		(layer "F.SilkS")
-		(uuid "ff9e1f79-5d35-41d2-ac09-9b4c926b7ef2")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.2)
-				(bold yes)
-			)
-			(justify right)
-		)
-	)
 	(gr_text "Decoder"
 		(at 173.8 85.2 90)
 		(layer "F.SilkS")
@@ -19551,7 +19659,7 @@
 		(end 146.8 81.325)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D13-K)")
+		(net "Net-(D23-K)")
 		(uuid "d4f1e8fa-c625-428d-8098-5e03299d288c")
 	)
 	(segment
@@ -19599,7 +19707,7 @@
 		(end 161.8 81.325)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D24-K)")
+		(net "Net-(D28-K)")
 		(uuid "c25f8a6e-906b-4d87-b0f6-5b19b4f20f48")
 	)
 	(segment
@@ -19647,7 +19755,7 @@
 		(end 164.8 81.325)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D26-K)")
+		(net "Net-(D29-K)")
 		(uuid "94658060-41ac-4488-b8d4-612a9904a30e")
 	)
 	(via
@@ -21308,23 +21416,23 @@
 		(end 164.8 99.125)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D25-K)")
+		(net "Net-(D13-K)")
 		(uuid "a52ef520-a58f-4eba-8379-83312f5d27db")
 	)
 	(segment
-		(start 137.8 82.9125)
-		(end 137.8 81.325)
+		(start 137.8 100.7125)
+		(end 137.8 99.125)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D8-K)")
-		(uuid "4377d1df-6bf4-4441-8aa7-827a9afd80a0")
+		(net "Net-(D4-K)")
+		(uuid "74fb9b33-8c4e-4752-831e-3d59f3516642")
 	)
 	(segment
 		(start 152.8 82.9125)
 		(end 152.8 81.325)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D16-K)")
+		(net "Net-(D25-K)")
 		(uuid "2f2a92f4-043c-42b4-ac9a-b16fa12f1d82")
 	)
 	(segment
@@ -21332,7 +21440,7 @@
 		(end 155.8 99.125)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D21-K)")
+		(net "Net-(D10-K)")
 		(uuid "3e7bc047-05e8-4829-9c20-be60abdadfb1")
 	)
 	(segment
@@ -21360,19 +21468,19 @@
 		(uuid "fd23002b-55c0-4568-8852-b72eee7ed1ff")
 	)
 	(segment
-		(start 137.8 100.7125)
-		(end 137.8 99.125)
+		(start 137.8 82.9125)
+		(end 137.8 81.325)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D7-K)")
-		(uuid "74fb9b33-8c4e-4752-831e-3d59f3516642")
+		(net "Net-(D20-K)")
+		(uuid "4377d1df-6bf4-4441-8aa7-827a9afd80a0")
 	)
 	(segment
 		(start 158.8 100.7125)
 		(end 158.8 99.125)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D22-K)")
+		(net "Net-(D11-K)")
 		(uuid "2f7747b5-4a40-4692-ac19-0ed88afe4b4f")
 	)
 	(segment
@@ -22660,23 +22768,23 @@
 		(end 167.8 99.125)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D27-K)")
+		(net "Net-(D14-K)")
 		(uuid "b3d23f21-a2ad-4167-8906-4454aaf18e0f")
 	)
 	(segment
-		(start 127.55 100.7125)
-		(end 127.55 99.125)
+		(start 127.55 82.9125)
+		(end 127.55 81.325)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D1-K)")
-		(uuid "57a4229d-9f9c-4017-8f47-9f9c66886f76")
+		(net "Net-(D17-K)")
+		(uuid "baa6b085-1bcf-4f81-a2fe-47e0e412c645")
 	)
 	(segment
 		(start 140.8 82.9125)
 		(end 140.8 81.325)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D10-K)")
+		(net "Net-(D21-K)")
 		(uuid "3091375c-a161-4caa-9975-b93f1008fb0e")
 	)
 	(segment
@@ -22684,39 +22792,39 @@
 		(end 167.8 81.325)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D28-K)")
+		(net "Net-(D30-K)")
 		(uuid "bdc44c7a-d795-4098-a263-2c51e150a479")
-	)
-	(segment
-		(start 131.8 100.7125)
-		(end 131.8 99.125)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(D3-K)")
-		(uuid "cf18fb64-ec59-449f-8204-25d9e020d589")
-	)
-	(segment
-		(start 134.8 82.9125)
-		(end 134.8 81.325)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(D6-K)")
-		(uuid "b52f3e1f-c73f-416d-b05b-2db002702434")
 	)
 	(segment
 		(start 131.8 82.9125)
 		(end 131.8 81.325)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D4-K)")
+		(net "Net-(D18-K)")
 		(uuid "48c456ae-d138-47c5-88c2-37b6e70632ae")
+	)
+	(segment
+		(start 134.8 100.7625)
+		(end 134.8 99.125)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(D3-K)")
+		(uuid "785c7740-2b11-4379-9378-1ced57f46e43")
+	)
+	(segment
+		(start 131.8 100.7125)
+		(end 131.8 99.125)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(D2-K)")
+		(uuid "cf18fb64-ec59-449f-8204-25d9e020d589")
 	)
 	(segment
 		(start 170.8 100.7125)
 		(end 170.8 99.125)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D29-K)")
+		(net "Net-(D15-K)")
 		(uuid "798f89d6-ca5f-4b23-8b23-6285073950a9")
 	)
 	(segment
@@ -22772,7 +22880,7 @@
 		(end 143.8 99.125)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D11-K)")
+		(net "Net-(D6-K)")
 		(uuid "ef869eac-bd1a-403b-8b7f-90774e32fba1")
 	)
 	(segment
@@ -22780,7 +22888,7 @@
 		(end 170.8 81.325)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D30-K)")
+		(net "Net-(D31-K)")
 		(uuid "42b59728-ad22-41bd-9b4a-843e5d42f195")
 	)
 	(segment
@@ -22796,7 +22904,7 @@
 		(end 146.8 99.125)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D14-K)")
+		(net "Net-(D7-K)")
 		(uuid "b6e9d22d-4b83-416e-ad68-a9f3fa163847")
 	)
 	(segment
@@ -22804,7 +22912,7 @@
 		(end 155.8 81.325)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D18-K)")
+		(net "Net-(D26-K)")
 		(uuid "0ee9cf14-9415-4508-a19f-26580f749228")
 	)
 	(segment
@@ -22812,103 +22920,15 @@
 		(end 161.8 99.125)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D23-K)")
-		(uuid "81660293-aab3-49e5-9794-e6ad4e7fcbd4")
-	)
-	(segment
-		(start 142.28 72.9)
-		(end 131.575 72.9)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(R3-Pad2)")
-		(uuid "178a55c8-0c31-46e2-972a-61c2ee19935d")
-	)
-	(segment
-		(start 131.575 72.9)
-		(end 131.2 73.275)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(R3-Pad2)")
-		(uuid "f38fe294-958c-4276-a78f-b06a90e50d76")
-	)
-	(segment
-		(start 134.8 100.7625)
-		(end 134.8 99.125)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(D5-K)")
-		(uuid "785c7740-2b11-4379-9378-1ced57f46e43")
-	)
-	(segment
-		(start 143.8 82.9125)
-		(end 143.8 81.325)
-		(width 0.5)
-		(layer "F.Cu")
 		(net "Net-(D12-K)")
-		(uuid "95a8a213-c2f5-40ed-b627-bdb958829e74")
-	)
-	(segment
-		(start 127.55 82.9125)
-		(end 127.55 81.325)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(D2-K)")
-		(uuid "baa6b085-1bcf-4f81-a2fe-47e0e412c645")
-	)
-	(segment
-		(start 149.8 100.7125)
-		(end 149.8 99.125)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(D17-K)")
-		(uuid "aeb17a87-a21a-4382-9c9f-c03405b48072")
-	)
-	(segment
-		(start 173.8 100.7125)
-		(end 173.8 99.125)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(D31-K)")
-		(uuid "0ba95628-2f87-451d-8e5d-ac35149b9022")
-	)
-	(segment
-		(start 149.8 82.9125)
-		(end 149.8 81.325)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(D15-K)")
-		(uuid "b622e4c9-21b6-4383-b716-430415bf1c73")
-	)
-	(segment
-		(start 140.8 100.7125)
-		(end 140.8 99.125)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(D9-K)")
-		(uuid "b5a9212f-7002-491a-a5ab-339a78d60f1a")
-	)
-	(segment
-		(start 152.8 100.7125)
-		(end 152.8 99.125)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(D19-K)")
-		(uuid "4db0fc13-8ff0-41f4-a4af-83279153cd81")
-	)
-	(segment
-		(start 158.8 82.9125)
-		(end 158.8 81.325)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(D20-K)")
-		(uuid "260becd9-0835-49ea-b14b-9078d1e3ed98")
+		(uuid "81660293-aab3-49e5-9794-e6ad4e7fcbd4")
 	)
 	(segment
 		(start 158.08 72.9)
 		(end 150.12 72.9)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(R4-Pad2)")
+		(net "Net-(R34-Pad2)")
 		(uuid "3d74ddc4-45e4-4ae8-9f1a-563b0cd7123d")
 	)
 	(segment
@@ -22916,7 +22936,7 @@
 		(end 146.675 72.9)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(R4-Pad2)")
+		(net "Net-(R34-Pad2)")
 		(uuid "c92ba449-e626-4bd8-80fa-ab379774c6cf")
 	)
 	(segment
@@ -22924,8 +22944,96 @@
 		(end 146.3 73.275)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(R4-Pad2)")
+		(net "Net-(R34-Pad2)")
 		(uuid "f776a0c1-27af-4d54-abc2-ee22b1af9b44")
+	)
+	(segment
+		(start 134.8 82.9125)
+		(end 134.8 81.325)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(D19-K)")
+		(uuid "b52f3e1f-c73f-416d-b05b-2db002702434")
+	)
+	(segment
+		(start 143.8 82.9125)
+		(end 143.8 81.325)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(D22-K)")
+		(uuid "95a8a213-c2f5-40ed-b627-bdb958829e74")
+	)
+	(segment
+		(start 127.55 100.7125)
+		(end 127.55 99.125)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(D1-K)")
+		(uuid "57a4229d-9f9c-4017-8f47-9f9c66886f76")
+	)
+	(segment
+		(start 149.8 100.7125)
+		(end 149.8 99.125)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(D8-K)")
+		(uuid "aeb17a87-a21a-4382-9c9f-c03405b48072")
+	)
+	(segment
+		(start 142.28 72.9)
+		(end 131.575 72.9)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(R33-Pad2)")
+		(uuid "178a55c8-0c31-46e2-972a-61c2ee19935d")
+	)
+	(segment
+		(start 131.575 72.9)
+		(end 131.2 73.275)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(R33-Pad2)")
+		(uuid "f38fe294-958c-4276-a78f-b06a90e50d76")
+	)
+	(segment
+		(start 173.8 100.7125)
+		(end 173.8 99.125)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(D16-K)")
+		(uuid "0ba95628-2f87-451d-8e5d-ac35149b9022")
+	)
+	(segment
+		(start 149.8 82.9125)
+		(end 149.8 81.325)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(D24-K)")
+		(uuid "b622e4c9-21b6-4383-b716-430415bf1c73")
+	)
+	(segment
+		(start 140.8 100.7125)
+		(end 140.8 99.125)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(D5-K)")
+		(uuid "b5a9212f-7002-491a-a5ab-339a78d60f1a")
+	)
+	(segment
+		(start 152.8 100.7125)
+		(end 152.8 99.125)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(D9-K)")
+		(uuid "4db0fc13-8ff0-41f4-a4af-83279153cd81")
+	)
+	(segment
+		(start 158.8 82.9125)
+		(end 158.8 81.325)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(D27-K)")
+		(uuid "260becd9-0835-49ea-b14b-9078d1e3ed98")
 	)
 	(zone
 		(net "GND")

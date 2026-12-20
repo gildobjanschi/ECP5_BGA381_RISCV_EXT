@@ -772,7 +772,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../Fabrication 12-20-2026/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -785,9 +785,9 @@
     "annotate_start_num": 0,
     "annotation": {
       "method": 0,
-      "sort_order": 0
+      "sort_order": 1
     },
-    "bom_export_filename": "",
+    "bom_export_filename": "../Fabrication 12-20-2026/ECP5.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
