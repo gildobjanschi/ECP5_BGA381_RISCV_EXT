@@ -99,6 +99,7 @@
 		)
 		(capping no)
 		(filling no)
+		(zone_defaults)
 		(aux_axis_origin 121.8 69.4)
 		(grid_origin 121.8 69.4)
 		(pcbplotparams
@@ -135,7 +136,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "../Fabrication 12-20-2026/")
+			(outputdirectory "../Fabrication 12-21-2026/")
 		)
 	)
 	(footprint "LED_SMD:LED_0603_1608Metric"
@@ -18234,7 +18235,7 @@
 	)
 	(gr_line
 		(start 130.4 94.6)
-		(end 145 94.6)
+		(end 148 94.6)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -18263,8 +18264,8 @@
 		(uuid "45064a3f-2802-4e14-90c1-b19f0dffbe5b")
 	)
 	(gr_line
-		(start 145 94.6)
-		(end 145 95.3)
+		(start 148 94.65)
+		(end 148 95.35)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -18273,17 +18274,7 @@
 		(uuid "ffbee8a4-9902-419d-a2fc-f4eb7895064f")
 	)
 	(gr_line
-		(start 145 109.75)
-		(end 145 109.05)
-		(stroke
-			(width 0.15)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "4519ecff-0db7-4a4e-9b73-89dfe521597e")
-	)
-	(gr_line
-		(start 145 109.8)
+		(start 151.2 109.8)
 		(end 130.4 109.8)
 		(stroke
 			(width 0.15)
@@ -18293,8 +18284,18 @@
 		(uuid "02a6c503-55ff-4b2f-91e9-1799c42efc33")
 	)
 	(gr_line
-		(start 145.8 109.75)
-		(end 145.8 109.05)
+		(start 151.2 109.8)
+		(end 151.2 109.1)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4519ecff-0db7-4a4e-9b73-89dfe521597e")
+	)
+	(gr_line
+		(start 152 109.75)
+		(end 152 109.05)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -18334,7 +18335,7 @@
 	)
 	(gr_line
 		(start 175.2 109.8)
-		(end 145.8 109.8)
+		(end 152 109.8)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -18485,8 +18486,8 @@
 			(justify right)
 		)
 	)
-	(gr_text "Instruction Types"
-		(at 131.7 111.2 0)
+	(gr_text "Instruction Data"
+		(at 131.9 111.2 0)
 		(layer "F.SilkS")
 		(uuid "cef1ba20-b776-425c-9ccc-786cfd5cf1da")
 		(effects
@@ -18524,7 +18525,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "Access"
+	(gr_text "Core"
 		(at 158.5 111.2 0)
 		(layer "F.SilkS")
 		(uuid "74e59775-85e7-42a4-a47d-45b2fc299557")
@@ -18617,6 +18618,19 @@
 		(at 143.8 95.9 90)
 		(layer "F.SilkS")
 		(uuid "121ca1c6-91ef-41a4-ada3-7fba80dc3b0c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "5"
+		(at 146.8 95.9 90)
+		(layer "F.SilkS")
+		(uuid "2c8768e7-b09c-458f-932e-dc2704264638")
 		(effects
 			(font
 				(size 1 1)
@@ -19145,10 +19159,10 @@
 			(justify right)
 		)
 	)
-	(gr_text "RVI"
-		(at 131.8 102.9 90)
+	(gr_text "CSR WR"
+		(at 131.8 103 90)
 		(layer "F.SilkS")
-		(uuid "b22d2d38-c250-4a1a-8048-9b77dad3750d")
+		(uuid "5aeb706c-9dfd-42d9-8d3e-1b06297c5e48")
 		(effects
 			(font
 				(size 1 1)
@@ -19171,10 +19185,10 @@
 			(justify right)
 		)
 	)
-	(gr_text "RVA"
-		(at 134.8 103 90)
+	(gr_text "CSR RD"
+		(at 134.8 102.9 90)
 		(layer "F.SilkS")
-		(uuid "9ea9e97a-aa4f-423e-9950-1d762bcfa579")
+		(uuid "7c4a71de-88f0-4efb-8633-4496768d5c87")
 		(effects
 			(font
 				(size 1 1)
@@ -19197,10 +19211,10 @@
 			(justify right)
 		)
 	)
-	(gr_text "RVM"
-		(at 137.8 102.8 90)
+	(gr_text "IO WR"
+		(at 137.8 103 90)
 		(layer "F.SilkS")
-		(uuid "7c2bfe39-0672-4b6b-8388-ef3b551616f6")
+		(uuid "cae22798-669c-457b-b4b1-29aa0a8eb220")
 		(effects
 			(font
 				(size 1 1)
@@ -19223,10 +19237,10 @@
 			(justify right)
 		)
 	)
-	(gr_text "RVB"
+	(gr_text "IO RD"
 		(at 140.8 102.9 90)
 		(layer "F.SilkS")
-		(uuid "8645cfdb-4357-4453-96d9-fa2dd6a9e5fd")
+		(uuid "66efb4e4-44ff-45ff-a4df-ca730e56bfe6")
 		(effects
 			(font
 				(size 1 1)
@@ -19249,10 +19263,10 @@
 			(justify right)
 		)
 	)
-	(gr_text "Other"
-		(at 143.9 102.9 90)
+	(gr_text "RAM WR"
+		(at 143.8 102.9 90)
 		(layer "F.SilkS")
-		(uuid "c36d5d33-0370-44be-a5e2-187f8988aa4c")
+		(uuid "bc06fe55-4bbc-4971-920b-4cce93101fdd")
 		(effects
 			(font
 				(size 1 1)
@@ -19275,10 +19289,10 @@
 			(justify right)
 		)
 	)
-	(gr_text "IRQ"
-		(at 146.8 103 90)
+	(gr_text "RAM RD"
+		(at 146.8 102.9 90)
 		(layer "F.SilkS")
-		(uuid "1dcf36a8-ef0c-4e89-b85b-931455fac055")
+		(uuid "3fa6f4e8-afe9-4c92-8bac-0bce362ea77b")
 		(effects
 			(font
 				(size 1 1)
@@ -19301,10 +19315,10 @@
 			(justify right)
 		)
 	)
-	(gr_text "CSR WR"
+	(gr_text "Flash RD"
 		(at 149.8 102.9 90)
 		(layer "F.SilkS")
-		(uuid "f101f4dd-1d66-40c6-9a21-e38583628b88")
+		(uuid "74ef548b-e063-4441-8676-595d43d55551")
 		(effects
 			(font
 				(size 1 1)
@@ -19327,10 +19341,10 @@
 			(justify right)
 		)
 	)
-	(gr_text "CSR RD"
-		(at 152.8 102.9 90)
+	(gr_text "IRQ"
+		(at 152.8 103 90)
 		(layer "F.SilkS")
-		(uuid "8c950ee8-c07d-4114-8a0f-5e33e99c4309")
+		(uuid "1dcf36a8-ef0c-4e89-b85b-931455fac055")
 		(effects
 			(font
 				(size 1 1)
@@ -19353,10 +19367,10 @@
 			(justify right)
 		)
 	)
-	(gr_text "IO WR"
+	(gr_text "CSR WR"
 		(at 155.8 102.9 90)
 		(layer "F.SilkS")
-		(uuid "1c0858e9-aaca-4cf1-b662-4cba291ae0e3")
+		(uuid "f101f4dd-1d66-40c6-9a21-e38583628b88")
 		(effects
 			(font
 				(size 1 1)
@@ -19379,10 +19393,10 @@
 			(justify right)
 		)
 	)
-	(gr_text "IO RD"
+	(gr_text "CSR RD"
 		(at 158.8 102.9 90)
 		(layer "F.SilkS")
-		(uuid "568a77bf-6bf5-4c73-b428-97512a0e2e5b")
+		(uuid "8c950ee8-c07d-4114-8a0f-5e33e99c4309")
 		(effects
 			(font
 				(size 1 1)
@@ -19408,7 +19422,7 @@
 	(gr_text "RAM WR"
 		(at 161.8 102.9 90)
 		(layer "F.SilkS")
-		(uuid "bc06fe55-4bbc-4971-920b-4cce93101fdd")
+		(uuid "8ff15ec2-dc49-4124-803d-516668d18879")
 		(effects
 			(font
 				(size 1 1)
